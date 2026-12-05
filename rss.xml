@@ -14,10 +14,35 @@
     <description>Exploring the digital life</description>
     <language>en-us</language>
 
-    <pubDate>Wed, 25 Nov 2026 11:19:08 PST</pubDate>
-    <lastBuildDate>Wed, 25 Nov 2026 11:19:08 PST</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 07:45:47 PST</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:45:47 PST</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>11ty</generator>
+
+    <item>
+      <title>Note 2026-12-05T07:45:47.000-08:00</title>
+
+      <link>https://techlifeweb.com/blog/2026/12/post-2026-12-05t074547/</link>
+
+      <!-- Summary / fallback -->
+      <description ><![CDATA[
+        <p>I've been learning some Esperanto with Duolingo. I think I need to pair it with something else if I'm serious about learning. It leans to memorization and doesn't teach language rules.<br />
+#Esperanto #language #learning</p>
+
+      ]]></description>
+
+      <!-- Full HTML content -->
+      <content:encoded><![CDATA[
+        <p>I've been learning some Esperanto with Duolingo. I think I need to pair it with something else if I'm serious about learning. It leans to memorization and doesn't teach language rules.<br />
+#Esperanto #language #learning</p>
+
+      ]]></content:encoded>
+
+      <pubDate>Sat, 05 Dec 2026 07:45:47 PST</pubDate>
+      <dc:creator>Scott Kingery</dc:creator>
+      <guid isPermaLink="true">https://techlifeweb.com/blog/2026/12/post-2026-12-05t074547/</guid>
+
+    </item>
 
     <item>
       <title>2 Bookmarklets for Cleaner, Easier Link Sharing</title>

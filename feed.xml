@@ -7,11 +7,26 @@
     <atom:link href="https://techlifeweb.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Exploring the digital life</description>
     <language>en-us</language>
-      <pubDate>Wed, 25 Nov 2026 11:19:08 PST</pubDate>
-      <lastBuildDate>Wed, 25 Nov 2026 11:19:08 PST</lastBuildDate>
+      <pubDate>Sat, 05 Dec 2026 07:45:47 PST</pubDate>
+      <lastBuildDate>Sat, 05 Dec 2026 07:45:47 PST</lastBuildDate>
       <docs>https://www.rssboard.org/rss-specification</docs>
       <generator>11ty</generator>
     
+    <item>
+      <title>Note 2026-12-05T07:45:47.000-08:00</title><link>https://techlifeweb.com/blog/2026/12/post-2026-12-05t074547/</link>
+      <description>
+        <div class="bridgy"><a aria-hidden="true" href="https://brid.gy/publish/mastodon"></a><data class="p-bridgy-omit-link" value="" />
+        </div>   
+        <div class="e-content e-bridgy-mastodon-content" >              
+            &lt;p&gt;I&#39;ve been learning some Esperanto with Duolingo. I think I need to pair it with something else if I&#39;m serious about learning. It leans to memorization and doesn&#39;t teach language rules.&lt;br&gt;
+#Esperanto #language #learning&lt;/p&gt;
+
+        </div>
+</description>
+      <pubDate>Sat, 05 Dec 2026 07:45:47 PST</pubDate>
+      <dc:creator>Scott Kingery</dc:creator>
+      <guid>https://techlifeweb.com/blog/2026/12/post-2026-12-05t074547/</guid>
+    </item>
     <item>
       <title>Note 2026-12-04T07:24:31.000-08:00</title><link>https://techlifeweb.com/techlifeweb@indieweb.social/117728730933756741/</link>
       <description>   
