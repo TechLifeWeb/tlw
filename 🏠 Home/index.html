@@ -5,7 +5,7 @@
     filters:
       and:
         - file.tags.contains(&quot;daily&quot;)
-        - '!file.path.startsWith(&quot;Support&quot;)'
+        - '!file.path.contains(&quot;template&quot;)'
     sort:
       - property: file.name
         direction: DESC

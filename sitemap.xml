@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     
         <url>
+            <loc>https://techlifeweb.com/techlifeweb@indieweb.social/117803799539685622/</loc>
+            <lastmod>2026-12-17T21:35:27.000Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/%F0%9F%8F%A0%20Home/</loc>
+            <lastmod>2026-12-17T07:41:34.460Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/glossary/</loc>
+            <lastmod>2026-12-17T07:40:08.765Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
             <loc>https://techlifeweb.com/techlifeweb@indieweb.social/117793454492137520/</loc>
             <lastmod>2026-12-16T01:44:35.000Z</lastmod>
             <changefreq>daily</changefreq>
@@ -262,12 +280,6 @@
         <url>
             <loc>https://techlifeweb.com/techlifeweb@indieweb.social/117708342880112089/</loc>
             <lastmod>2026-12-01T00:59:34.000Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/%F0%9F%8F%A0%20Home/</loc>
-            <lastmod>2026-12-01T00:31:51.341Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -3440,12 +3452,6 @@
         </url>
     
         <url>
-            <loc>https://techlifeweb.com/garden/glossary/</loc>
-            <lastmod>2026-08-11T06:08:07.089Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
             <loc>https://techlifeweb.com/garden/excel/</loc>
             <lastmod>2026-08-11T06:08:07.087Z</lastmod>
             <changefreq>daily</changefreq>
@@ -5482,12 +5488,6 @@
         <url>
             <loc>https://techlifeweb.com/blog/2025/08/repost-2025-08-21T174643/</loc>
             <lastmod>2025-08-22T01:46:44.000Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/%F0%9F%93%8CPersonal%20PKM%20Guidelines/</loc>
-            <lastmod>2025-08-13T00:00:00.000Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
