@@ -2,6 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     
         <url>
+            <loc>https://techlifeweb.com/techlifeweb@indieweb.social/117830643403167241/</loc>
+            <lastmod>2026-12-22T15:22:12.000Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
             <loc>https://techlifeweb.com/techlifeweb@indieweb.social/117825852549857275/</loc>
             <lastmod>2026-12-21T19:03:50.000Z</lastmod>
             <changefreq>daily</changefreq>
@@ -3074,12 +3080,6 @@
         </url>
     
         <url>
-            <loc>https://techlifeweb.com/TaskNotes/Tasks/TN-20260830125404/</loc>
-            <lastmod>2026-08-30T19:55:46.963Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
             <loc>https://techlifeweb.com/techlifeweb@indieweb.social/117185296448937030/</loc>
             <lastmod>2026-08-30T16:01:59.000Z</lastmod>
             <changefreq>daily</changefreq>
@@ -3130,12 +3130,6 @@
         <url>
             <loc>https://techlifeweb.com/techlifeweb@indieweb.social/117165414078956653/</loc>
             <lastmod>2026-08-27T03:45:38.000Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/TaskNotes/Tasks/TN-20260826124136/</loc>
-            <lastmod>2026-08-26T20:47:28.502Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -3256,12 +3250,6 @@
         <url>
             <loc>https://techlifeweb.com/techlifeweb@indieweb.social/117131011751639260/</loc>
             <lastmod>2026-08-21T01:56:40.000Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/TaskNotes/Tasks/TN-YYYYMMddHHmmss/</loc>
-            <lastmod>2026-08-20T01:50:58.872Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -4166,18 +4154,6 @@
         </url>
     
         <url>
-            <loc>https://techlifeweb.com/TaskNotes/Archive/TN-YYYYMMddHHmmss/</loc>
-            <lastmod>2026-07-26T06:44:05.526Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/TaskNotes/Archive/Testing%20in%20the%20phone/</loc>
-            <lastmod>2026-07-26T06:44:05.525Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
             <loc>https://techlifeweb.com/techlifeweb@indieweb.social/116984658385064148/</loc>
             <lastmod>2026-07-26T05:37:05.000Z</lastmod>
             <changefreq>daily</changefreq>
@@ -4198,12 +4174,6 @@
         <url>
             <loc>https://techlifeweb.com/techlifeweb@indieweb.social/116981680535911208/</loc>
             <lastmod>2026-07-25T16:59:47.000Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/TaskNotes/Start%20Here/</loc>
-            <lastmod>2026-07-25T06:56:39.092Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
