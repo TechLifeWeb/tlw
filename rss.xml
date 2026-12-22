@@ -14,10 +14,76 @@
     <description>Exploring the digital life</description>
     <language>en-us</language>
 
-    <pubDate>Sat, 05 Dec 2026 07:45:47 PST</pubDate>
-    <lastBuildDate>Sat, 05 Dec 2026 07:45:47 PST</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 10:35:59 PST</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:35:59 PST</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>11ty</generator>
+
+    <item>
+      <title>Note 2026-12-21T10:35:59.000-08:00</title>
+
+      <link>https://techlifeweb.com/blog/2026/12/post-2026-12-21T103559/</link>
+
+      <!-- Summary / fallback -->
+      <description ><![CDATA[
+        <p>I Hired an AI to Do My Chores. Now I Maintain the AI.:</p>
+<blockquote>
+"Hiring a personal AI assistant taught me that you can’t automate away upkeep—and that might be a good thing"
+</blockquote>
+via: <a href="https://every.to/p/i-hired-an-ai-to-do-my-chores-now-i-maintain-the-ai" target="_blank" rel="noopener noreferrer">https://every.to/p/i-hired-an-ai-to-do-my-chores-now-i-maintain-the-ai</a>
+#ai 
+
+      ]]></description>
+
+      <!-- Full HTML content -->
+      <content:encoded><![CDATA[
+        <p>I Hired an AI to Do My Chores. Now I Maintain the AI.:</p>
+<blockquote>
+"Hiring a personal AI assistant taught me that you can’t automate away upkeep—and that might be a good thing"
+</blockquote>
+via: <a href="https://every.to/p/i-hired-an-ai-to-do-my-chores-now-i-maintain-the-ai" target="_blank" rel="noopener noreferrer">https://every.to/p/i-hired-an-ai-to-do-my-chores-now-i-maintain-the-ai</a>
+#ai 
+
+      ]]></content:encoded>
+
+      <pubDate>Mon, 21 Dec 2026 10:35:59 PST</pubDate>
+      <dc:creator>Scott Kingery</dc:creator>
+      <guid isPermaLink="true">https://techlifeweb.com/blog/2026/12/post-2026-12-21T103559/</guid>
+
+    </item>
+
+    <item>
+      <title>Note 2026-12-17T17:28:31.000-08:00</title>
+
+      <link>https://techlifeweb.com/blog/2026/12/post-2026-12-17T172831/</link>
+
+      <!-- Summary / fallback -->
+      <description ><![CDATA[
+        <p>Vivaldi 8.3 for Desktop has an excellent new feature: Copy Sanitized Link</p>
+<blockquote>
+"Links often carry tracking parameters that tell a site who shared them and where they came from. Copy Sanitized Link strips those out before the link reaches your clipboard, so the person you send it to gets the page and nothing else. It’s an easy habit that keeps a bit more of your browsing to yourself."
+</blockquote>
+via: <a href="https://vivaldi.com/blog/vivaldi-on-desktop-8-3/" target="_blank" rel="noopener noreferrer">https://vivaldi.com/blog/vivaldi-on-desktop-8-3/</a>
+#vivaldi 
+
+      ]]></description>
+
+      <!-- Full HTML content -->
+      <content:encoded><![CDATA[
+        <p>Vivaldi 8.3 for Desktop has an excellent new feature: Copy Sanitized Link</p>
+<blockquote>
+"Links often carry tracking parameters that tell a site who shared them and where they came from. Copy Sanitized Link strips those out before the link reaches your clipboard, so the person you send it to gets the page and nothing else. It’s an easy habit that keeps a bit more of your browsing to yourself."
+</blockquote>
+via: <a href="https://vivaldi.com/blog/vivaldi-on-desktop-8-3/" target="_blank" rel="noopener noreferrer">https://vivaldi.com/blog/vivaldi-on-desktop-8-3/</a>
+#vivaldi 
+
+      ]]></content:encoded>
+
+      <pubDate>Thu, 17 Dec 2026 17:28:31 PST</pubDate>
+      <dc:creator>Scott Kingery</dc:creator>
+      <guid isPermaLink="true">https://techlifeweb.com/blog/2026/12/post-2026-12-17T172831/</guid>
+
+    </item>
 
     <item>
       <title>Note 2026-12-05T07:45:47.000-08:00</title>
