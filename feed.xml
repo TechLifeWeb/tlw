@@ -7,11 +7,26 @@
     <atom:link href="https://techlifeweb.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Exploring the digital life</description>
     <language>en-us</language>
-      <pubDate>Mon, 21 Dec 2026 10:35:59 PST</pubDate>
-      <lastBuildDate>Mon, 21 Dec 2026 10:35:59 PST</lastBuildDate>
+      <pubDate>Wed, 23 Dec 2026 07:23:24 PST</pubDate>
+      <lastBuildDate>Wed, 23 Dec 2026 07:23:24 PST</lastBuildDate>
       <docs>https://www.rssboard.org/rss-specification</docs>
       <generator>11ty</generator>
     
+    <item>
+      <title>Note 2026-12-23T07:23:24.000-08:00</title><link>https://techlifeweb.com/blog/2026/12/post-2026-12-23t072324/</link>
+      <description>
+        <div class="bridgy"><a aria-hidden="true" href="https://brid.gy/publish/mastodon"></a><data class="p-bridgy-omit-link" value="" />
+        </div>   
+        <div class="e-content e-bridgy-mastodon-content" >              
+            &lt;p&gt;King Tides, Super Moon, Kelvin Waves, El Nino = big waves! &lt;a href=&quot;https://www.youtube.com/watch?v=OtJYqweRnuQ&quot;&gt;https://www.youtube.com/watch?v=OtJYqweRnuQ&lt;/a&gt;&lt;br&gt;
+#sandiego&lt;/p&gt;
+
+        </div>
+</description>
+      <pubDate>Wed, 23 Dec 2026 07:23:24 PST</pubDate>
+      <dc:creator>Scott Kingery</dc:creator>
+      <guid>https://techlifeweb.com/blog/2026/12/post-2026-12-23t072324/</guid>
+    </item>
     <item>
       <title>Note 2026-12-23T07:16:06.000-08:00</title><link>https://techlifeweb.com/techlifeweb@indieweb.social/117836281727483552/</link>
       <description>   
