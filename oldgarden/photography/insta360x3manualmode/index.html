@@ -1,0 +1,25 @@
+<div class="mermaid">%%{init: {'theme':'forest'}}%%
+flowchart TD
+    id1[Start with Manual Mode] --> id2(Set ISO 100 )
+    id2 --> id3{Is camera in motion?}
+    id3 --> |NO| id4(Set shuter speed 2xFPS)
+    id3 --> |MODERATE| id5(Set shuter speed 4xFPS)
+    id3 --> |EXTREME| id6(Set shuter speed 8xFPS)
+    id4 --> id7([Base settings])
+    id5 --> id7
+    id6 --> id7
+    id7 --> id8{Is video too bright?}
+    id8 --> |YES| id9(Increase shutter speed 1 step)
+    id9 --> id8
+    id8 --> |NO| id10{Is video too dark?}
+    id10 --> |NO| id13([Perfect! Go take some video])
+    id10 --> |YES| id11{Is ISO set to 400?}
+    id11 --> |YES| id14([Too dark to film])
+    id11 --> |NO| id12(Increase ISO 1 step)
+    id12 --> id8</div><p><strong>ISO</strong><br>
+Lower = darker; less noise<br>
+Higher = brighter; more noise</p>
+<p><strong>Shutter Speed</strong><br>
+Lower = brighter more motion blur<br>
+Higher = darker less motion blur</p>
+<p><a href="/oldgarden/photography/insta360x3cameranotes/">Insta360 Camera Notes</a></p>

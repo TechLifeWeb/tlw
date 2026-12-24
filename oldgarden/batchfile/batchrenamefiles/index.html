@@ -1,0 +1,19 @@
+<p>This example code will remove a string called &quot;mysting&quot; from all the files in <code>C:\Users\thisuser\Downloads</code></p>
+<pre><code>@echo off
+SetLocal ENABLEDELAYEDEXPANSION
+set codepath=%~dp0
+cd &quot;%codepath%&quot;
+
+::Set the folder that you want to loop through
+set foldertocheck=C:\Users\thisuser\Downloads
+::Set the string you want ot remove from the file names
+set stringtoremove=mystring
+
+FOR %%G IN (&quot;%foldertocheck%\*.*&quot;) DO (
+    set filename=&quot;%%~nG%%~xG&quot;
+    set filename=!filename:%stringtoremove%=!
+    REM Rename only if there is a difference between new filename and old filename in %%G
+    IF NOT !filename! == &quot;%%~nG%%~xG&quot; ren &quot;%%~G&quot; !filename!
+)
+</code></pre>
+<p><a href="/oldgarden/windowsbatchfileexamples/">Windows Batch File Examples</a></p>

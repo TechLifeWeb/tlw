@@ -1,0 +1,30 @@
+<p>In Control Panel\All Control Panel Items\Power Options:</p>
+<ul>
+<li>Click Create new Power Plan
+<ul>
+<li>This creates a new plan based on how you have Balanced set<br>
+In a Windows terminal (run as admin) Run the following commands:</li>
+</ul>
+</li>
+<li>Set the PC to show Performance Boost Mode</li>
+</ul>
+<pre><code>powercfg -attributes SUB_PROCESSOR PERFBOOSTMODE -ATTRIB_HIDE
+</code></pre>
+<ul>
+<li>Turn off Performance Boost Mode on Battery using the current battery profile</li>
+</ul>
+<pre><code>powercfg /setdcvalueindex SCHEME_CURRENT SUB_PROCESSOR PERFBOOSTMODE 0
+</code></pre>
+<ul>
+<li>Set active</li>
+</ul>
+<pre><code>powercfg /setactive SCHEME_CURRENT
+</code></pre>
+<ul>
+<li>Verify the setting (you should see &quot;Current DC Power Setting Index: 0x00000000&quot;)</li>
+</ul>
+<pre><code>powercfg /query SCHEME_CURRENT SUB_PROCESSOR PERFBOOSTMODE
+</code></pre>
+<p>The above is based on:<br>
+<a href="https://www.howtogeek.com/windows-11-disable-cpu-boost-better-battery-life/#threads" target="_blank" rel="noopener noreferrer">I changed one hidden Windows setting, and my laptop saw 36% less battery drain</a><br>
+<a href="https://www.elevenforum.com/t/add-or-remove-processor-performance-boost-mode-in-power-options-on-windows-11.47581/" target="_blank" rel="noopener noreferrer">Add or Remove &quot;Processor performance boost mode&quot; in Power Options on Windows 11 | Windows 11 Forum</a></p>

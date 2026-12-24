@@ -1,0 +1,36 @@
+<h2 id="documentation" tabindex="-1">Documentation <a class="external-link" href="#documentation" aria-hidden="true">#</a></h2>
+<ul>
+<li><a href="https://www.raspberrypi.com/software/" target="_blank" rel="noopener noreferrer">Raspberry Pi software – Raspberry Pi</a></li>
+<li><a href="https://www.tomshardware.com/how-to/static-ip-raspberry-pi" target="_blank" rel="noopener noreferrer">How to Set a Static IP Address on Raspberry Pi | Tom's Hardware</a></li>
+<li><a href="https://docs.pi-hole.net/" target="_blank" rel="noopener noreferrer">Overview of Pi-hole - Pi-hole documentation</a></li>
+<li><a href="https://discourse.pi-hole.net/t/how-do-i-configure-my-devices-to-use-pi-hole-as-their-dns-server/245" target="_blank" rel="noopener noreferrer">How do I configure my devices to use Pi-hole as their DNS server? - FAQs - Pi-hole Userspace</a> 'Generally, there are three different methods that will enable devices on your network to be protected by Pi-hole.'</li>
+<li><a href="/stubs/">Wrangling DNS on Your Network&comma; Part 1 Pi-hole 1</a></li>
+</ul>
+<pre><code>nano /etc/dhcpcd.conf
+
+interface wlan0
+static_routers=192.168.1.1
+static domain_name_servers=1.1.1.1
+inform ip_address=192.168.1.225/24
+</code></pre>
+<p><a href="https://raspberrytips.com/set-date-time-raspberry-pi/" target="_blank" rel="noopener noreferrer">How to Set the Date &amp; Time on Raspberry Pi (Desktop &amp; Lite) – RaspberryTips</a></p>
+<pre><code>sudo date -s '2024-03-08 07:54:00'
+</code></pre>
+<h2 id="blocklists" tabindex="-1">Blocklists <a class="external-link" href="#blocklists" aria-hidden="true">#</a></h2>
+<p>https://avoidthehack.com/best-pihole-blocklists#stockblocklists</p>
+<pre><code>https://big.oisd.nl
+</code></pre>
+<p>Check if a domain is in your list</p>
+<pre><code>pihole -q domain-name-here
+</code></pre>
+<h2 id="to-update-the-os" tabindex="-1">To Update the OS <a class="external-link" href="#to-update-the-os" aria-hidden="true">#</a></h2>
+<ul>
+<li>First run <code>sudo apt update</code></li>
+<li>Then run <code>sudo apt upgrade</code></li>
+<li>If needed, <code>sudo apt upgrade --fix-missing</code></li>
+<li>Then restart with <code>sudo shutdown -r now</code></li>
+</ul>
+<p>Reboot raspberry pi<br>
+<code>sudo shutdown -r now</code></p>
+<p>Shutdown raspberry pi<br>
+<code>sudo shutdown -h now</code></p>

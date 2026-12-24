@@ -1,0 +1,350 @@
+<p>I've set up my laptop to dual boot Windows and Linux. My goal here is to document any changes I've made along the way as I get used to this new OS.</p>
+<ul>
+<li>
+<h2 id="installation" tabindex="-1"><strong>Installation</strong> <a class="external-link" href="#installation" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>Preparing Windows 11 to Dual Boot</strong>
+<ul>
+<li>Used Windows Drive Management to shrink C: by 75GB (76800 MB)</li>
+</ul>
+</li>
+<li><strong>Create USB drive</strong>
+<ul>
+<li>Used <a href="https://rufus.ie/en/" target="_blank" rel="noopener noreferrer">Rufus</a> to create the USB drive for the Linux ISO</li>
+</ul>
+</li>
+<li><strong>Partitions created during install</strong>
+<ul>
+<li>In the empty 75GB partition I created above I set it up this way
+<ul>
+<li>300 MiB fat32 /boot.efi labeled boot flagged boot</li>
+<li>50 GiB ext4 / labeled OS flagged root</li>
+<li>15 GiB linux swap labeled swap flagged swap</li>
+<li>The rest ext4 /home labeled home</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<h2 id="post-install" tabindex="-1"><strong>Post Install</strong> <a class="external-link" href="#post-install" aria-hidden="true">#</a></h2>
+<ul>
+<li>ctrl+alt+t will open up the terminal window</li>
+<li><strong>Update your System</strong></li>
+</ul>
+</li>
+</ul>
+<pre><code># Update the package list
+sudo apt update
+# Upgrade the installed packages
+sudo apt upgrade
+# Install a package
+sudo apt install &lt;package_name&gt;
+# Remove a package
+sudo apt remove &lt;package_name&gt;
+</code></pre>
+<ul>
+<li>
+<p><strong>Check Drivers</strong></p>
+<ul>
+<li>Search the menu for Software &amp; Updates (on Kubuntu, search for Software and click Driver Manager)
+<ul>
+<li>Click the Additional Drivers tab and let the system find any additional divers to install</li>
+<li>Select them (usually says 'tested') and click apply changes</li>
+</ul>
+</li>
+<li><strong>Enable the Firewall</strong>
+<ul>
+<li><code>sudo ufw enable</code></li>
+</ul>
+</li>
+<li><strong>Install git</strong>
+<ul>
+<li><code>sudo apt install git</code></li>
+</ul>
+</li>
+<li><strong>Install auto-cpufreq</strong>
+<ul>
+<li><a href="https://github.com/AdnanHodzic/auto-cpufreq/?tab=readme-ov-file#install---auto-cpufreq-daemon" target="_blank" rel="noopener noreferrer">auto-cpufreq: Automatic CPU speed &amp; power optimizer for Linux</a></li>
+<li><code>git clone https://github.com/AdnanHodzic/auto-cpufreq.git</code></li>
+<li><code>cd auto-cpufreq &amp;&amp; sudo ./auto-cpufreq-installer</code></li>
+<li><code>sudo auto-cpufreq --install</code></li>
+</ul>
+</li>
+<li><strong>Fix clock on dual boot installations</strong>
+<ul>
+<li>Windows uses local time and Linux uses UTC. This causes the clock to change in Windows if you boot into Windows after booting into Linux</li>
+<li>This video will explain https://www.youtube.com/watch?v=3ieh2zY1qsM</li>
+<li>All you really need to do is set Linux to use Local time instead of UTC with terminal and entering <code>timedatectl set-local-rtc 1 --adjust-system-clock</code></li>
+</ul>
+</li>
+<li><strong>Set Sources to Local Repositories</strong>
+<ul>
+<li>This can help speed up your updates because your computer will be looking for updates from servers closer to you</li>
+<li>Open the main menu and search for Software Sources</li>
+<li>Next to the Main mirror and wait a minute for the list to build. One of the ones closest to you should have a high speed rating. Select on of those.</li>
+<li>Do the same for the Base mirror</li>
+</ul>
+</li>
+<li>Trackpad Mint XFCE
+<ul>
+<li>To enable tap to click on your trackpad in Linux Mint with XFCE, go to System Settings, select Mouse and Touchpad, then navigate to the Touchpad tab and enable the &quot;Tap to Click&quot; option.</li>
+</ul>
+</li>
+<li>Windows shares
+<ul>
+<li>Install Samba <code>sudo apt install samba</code></li>
+<li>in your file manager: <code>smb://computerName.local</code> should let you browse and choose a drive or <code>smb://computerName.local/drive</code> if you know the drive (where computerName is the actual name of the Windows computer you are trying to access)</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<h2 id="zorin-os-notes" tabindex="-1"><strong>Zorin OS Notes</strong> <a class="external-link" href="#zorin-os-notes" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>Super Key (aka Windows Key)</strong>
+<ul>
+<li>Set this to open the menu by going into Zorin Appearance, click the interface tab</li>
+<li>Then set left super key to Zorin menu</li>
+<li>Note, you can do this and other appearance settings right after install if you go through the tutorial</li>
+</ul>
+</li>
+<li><strong>Display</strong>
+<ul>
+<li>Set scaling to 125% (this is how my Windows was set)
+<ul>
+<li>Settings - Displays - adjust scale by clicking the drop down</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Trackpad</strong>
+<ul>
+<li>Right click doesn't work in Gnome, you have to tap with two fingers to get the same result</li>
+</ul>
+</li>
+<li><strong>Install Gnome Tweaks</strong>
+<ul>
+<li>This is actually supposed to let you fix the right click but the option isn't there for me</li>
+<li>Still worth having</li>
+</ul>
+</li>
+<li><strong>Fonts</strong>
+<ul>
+<li>Install <a href="https://help.zorin.com/docs/system-software/microsoft-fonts/" target="_blank" rel="noopener noreferrer">Microsoft Fonts </a> for compatibility
+<ul>
+<li>The Aptos Fonts were a little trickier to install
+<ul>
+<li>Download <a href="https://www.microsoft.com/en-us/download/details.aspx?id=106087" target="_blank" rel="noopener noreferrer">Microsoft Aptos Fonts</a></li>
+<li>Open the Files app and navigate to your “Downloads” folder.</li>
+<li>Right-click on the downloaded “Microsoft Aptos Fonts.zip” file and select “Extract Here”.</li>
+<li>Navigate to the newly-extracted “Microsoft Aptos Fonts” folder.</li>
+<li>Find and empty space and right-click in the “Microsoft Aptos Fonts” folder and choose &quot;Open in Terminal&quot;</li>
+<li>Enter <code>cd /usr/share/fonts/truetype</code> this will let you change directory to this folder</li>
+<li>Create a new aptos-fonts folder by entering <code>sudo mkdir aptos-fonts</code> . Enter your password at the prompt</li>
+<li>Go back to where you downloaded and extracted the fonts by entering <code>cd ~/Downloads/'Microsoft Aptos Fonts'</code> (Make sure you have those single quotes because spaces are bad)</li>
+<li>Next enter <code>sudo mv -v Apto*.ttf /usr/share/fonts/truetype/aptos-fonts</code> which will copy your fonts to the new directory you created above</li>
+<li>Enter <code>sudo fc-cache -f -v</code> to refresh your fonts</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Interface Notes</strong>
+<ul>
+<li>Tapping with 2 fingers on the trackpad is like a right-click of a mouse (this is a Gnome thing)</li>
+<li>To see hidden files in the Files app, click the hamburger menu on the top of the left pane and select the hidden files option</li>
+</ul>
+</li>
+<li><strong>OneDrive Integration</strong>
+<ul>
+<li>To enable this integration, open the Settings app → Online Accounts → “Microsoft 365 + OneDrive” → click “Sign In…” and enter your login details. You’ll then be able to browse and manage your OneDrive files directly from the sidebar in the Files app.</li>
+</ul>
+</li>
+<li><strong>Remote Desktop</strong>
+<ul>
+<li>Zorin OS comes with an app called Remmina that is a Remote Desktop client. If you forget the name, just type 'RDP' into the menu search and you'll find it
+<ul>
+<li>Remmina also works for VNC and SSH</li>
+<li>If you are trying to access a local computer via Remmina, you might need '.local' after the name. For example, I have a computer called Syncserv to access it I enter Syncserv.local</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Windows Apps</strong>
+<ul>
+<li><a href="https://help.zorin.com/docs/apps-games/windows-app-support/" target="_blank" rel="noopener noreferrer">Windows App Support - Zorin Help</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<h2 id="enabling-zram" tabindex="-1">Enabling zram <a class="external-link" href="#enabling-zram" aria-hidden="true">#</a></h2>
+<ul>
+<li>To enable Zram, install the necessary tool with:
+<ul>
+<li><code>sudo apt-get install zram-config</code></li>
+</ul>
+</li>
+<li>Then enable Zram with:
+<ul>
+<li><code>sudo systemctl enable --now zram-config</code></li>
+</ul>
+</li>
+<li>Disable the swap file with
+<ul>
+<li><code>sudo nano /etc/fstab</code></li>
+</ul>
+</li>
+<li>In that file, comment out the /swap line like this:
+<ul>
+<li><code>#/swap</code></li>
+</ul>
+</li>
+<li>Disable swap with:
+<ul>
+<li><code>sudo swapoff /swapfile</code></li>
+</ul>
+</li>
+<li>Reboot your system to activate Zram</li>
+</ul>
+</li>
+<li>
+<h2 id="terminal-commands" tabindex="-1"><strong>Terminal Commands</strong> <a class="external-link" href="#terminal-commands" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>Quickly open the terminal</strong>
+<ul>
+<li>ctrl+alt+t</li>
+</ul>
+</li>
+<li><strong>Check network settings</strong>
+<ul>
+<li><code>nmcli device show</code>
+<ul>
+<li>To show just the DHCP/DNS details like Windows ipconfig /all you can use grep like this:
+<ul>
+<li><code>nmcli device show | grep IP4</code></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Show details of your graphics card</strong>
+<ul>
+<li>-<code>sudo lshw -C video</code></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<h2 id="app-notes" tabindex="-1"><strong>App Notes</strong> <a class="external-link" href="#app-notes" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>Vivaldi Browser</strong>
+<ul>
+<li>If you already use Vivaldi on another computer and you have syncing turned on (if you don't already, do that to speed things up)
+<ul>
+<li>Know you account user name and password</li>
+<li>Export your encryption key to a txt file and save it to a flash drive</li>
+<li>Install Vivaldi on Linux</li>
+<li>On first run, click the profile icon</li>
+<li>Enter your username and password</li>
+<li>Click on the link to load your encryption key and navigate to the flash drive and select the text file to load</li>
+<li>Your browser will start to sync all your favorites and extensions</li>
+<li>Set up any extensions that require set up like Bit Warden</li>
+<li>In Settings, set your theme if you like to use dark themes
+<ul>
+<li>You can also choose to have websites appear dark in the Appearance tab</li>
+</ul>
+</li>
+<li>Change search engines to Duck Duck Go</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Syncthing</strong>
+<ul>
+<li>Syncthing was already installed for me so I didn't have to install it</li>
+<li>Open Gnome Tweaks (mentioned above) and add Start Syncthing to the Start Up Applications tab</li>
+<li>On Kubuntu, you can search for Autostart and add Start Syncthing to that</li>
+</ul>
+</li>
+<li><strong>Obsidian</strong>
+<ul>
+<li>For Obsidian to work, you have to enable permissions on the vault folder
+<ul>
+<li>Set it so Owner can &quot;View and modify content&quot; on the top level and all subfolders</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>OnlyOffice Desktop</strong>
+<ul>
+<li>I don't do a lot of Word or Excel work on my personal laptop but I've heard people say they have found OnlyOffice Desktop to be more compatible with MS Office documents</li>
+</ul>
+</li>
+<li><strong>Espanso</strong>
+<ul>
+<li><a href="https://espanso.org/" target="_blank" rel="noopener noreferrer">Espanso</a> is a Privacy-first, Cross-platform Text Expander. It is similar to AutoHotKey on Windows. Here are the details to get it installed on Zorin OS from <a href="https://espanso.org/docs/install/linux/#deb-wayland" target="_blank" rel="noopener noreferrer">Install on Linux | Espanso</a>:
+<ul>
+<li><code>wget https://github.com/espanso/espanso/releases/latest/download/espanso-debian-wayland-amd64.deb</code></li>
+<li><code>sudo apt install ./espanso-debian-wayland-amd64.deb</code></li>
+<li>You can safely ignore any N: Download is performed unsandboxed as root note from apt.</li>
+<li><code>sudo setcap &quot;cap_dac_override+p&quot; $(which espanso)</code></li>
+<li><code>espanso service register</code></li>
+<li><code>espanso start</code></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Emote</strong>
+<ul>
+<li>Handy emoji picker</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<h2 id="helpful-pages" tabindex="-1"><strong>Helpful pages</strong> <a class="external-link" href="#helpful-pages" aria-hidden="true">#</a></h2>
+<ul>
+<li><a href="https://www.kubuntuforums.net/forum/currently-supported-releases/kubuntu-24-04-nitpick-noble-lts/post-installation-az/678534-essential-and-strongly-recommended-things-to-do-directly-after-a-kubuntu-24-04-lts-installation" target="_blank" rel="noopener noreferrer">Essential and strongly recommended things to do directly after a Kubuntu 24.04 LTS installation - Kubuntu Forums</a>
+<ul>
+<li>Set 1 was unneeded because <strong>/etc/fstab</strong> was already set to 'defaults'</li>
+</ul>
+</li>
+<li><a href="https://www.kubuntuforums.net/forum/currently-supported-releases/kubuntu-24-04-nitpick-noble-lts/post-installation-az/678521-how-to-enable-flatpak-in-kubuntu-24-04-lts" target="_blank" rel="noopener noreferrer">How to enable Flatpak in Kubuntu 24.04 LTS - Kubuntu Forums</a></li>
+<li><a href="https://www.zdnet.com/article/how-to-easily-run-windows-apps-on-linux-with-wine/" target="_blank" rel="noopener noreferrer">How to easily run Windows apps on Linux with Wine | ZDNET</a></li>
+</ul>
+</li>
+<li>
+<h2 id="kubuntu-notes" tabindex="-1"><strong>Kubuntu Notes</strong> <a class="external-link" href="#kubuntu-notes" aria-hidden="true">#</a></h2>
+<ul>
+<li><strong>Touch pad</strong>
+<ul>
+<li>Search for Touchpad settings to be more like Windows
+<ul>
+<li>Set tapping to tap-to-click</li>
+<li>Set Scrolling to &quot;Invert scroll direction&quot;</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Display</strong>
+<ul>
+<li>Set global scaling to 125% (this is how Windows is set up on my laptop)
+<ul>
+<li>Search for &quot;Display Configuration&quot; and move the slider or enter the value</li>
+</ul>
+</li>
+<li>Set Theme: Breeze Dark then Colors: Catppuccin.Mocha</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h2 id="special-distros" tabindex="-1">Special Distros <a class="external-link" href="#special-distros" aria-hidden="true">#</a></h2>
+<ul>
+<li><a href="https://www.howtogeek.com/ubuntu-studio-is-linuxs-best-kept-secret-for-creators/?user=dGVjaGxpZmVibG9nZ2VkQGdtYWlsLmNvbQ&lctg=2017937f2fb2d980da3058d6c9dda2222bab2e1719987346cffd9c1c28a5bb83" target="_blank" rel="noopener noreferrer">Ubuntu Studio is Linux's best-kept secret for creators</a></li>
+</ul>

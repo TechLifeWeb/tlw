@@ -1,0 +1,12 @@
+<pre><code class="language-batch">@echo off
+echo Clearing caches...
+For /R &quot;%localappdata%\Microsoft\Office\16.0\OfficeFileCache&quot; %%i IN (*.*) do (
+	del &quot;%%i&quot;
+)
+%localappdata%\Microsoft\OneDrive\onedrive.exe /reset
+timeout 3
+start %localappdata%\Microsoft\OneDrive\onedrive.exe
+echo onedrive has been reset
+pause
+</code></pre>
+<p><a href="/oldgarden/windowsbatchfileexamples/">Windows Batch File Examples</a></p>
