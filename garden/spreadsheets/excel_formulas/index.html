@@ -105,7 +105,7 @@
                 <hgroup><h1 class="p-name entry-title">&#127793;Excel formulas</h1>
                 <br><small>Published <address class="p-author author h-card vcard"><a rel="author" href="/hcard/" class="u-url url p-name fn"></a><span style="display: none"><picture><source type="image/webp" srcset="/img/MYHC-uSYOi-200.webp 200w"><img class="u-photo photo" src="/img/MYHC-uSYOi-200.jpeg" decoding="async" alt="Scott Kingery" width="200" height="200"></picture></span></address>
 &nbsp;on&nbsp;
-                    <time class="entry-date updated published dt-updated dt-published" datetime="2026-12-23T23:07:29.953-08:00">Dec 23, 2026, 11:07 PM</time>
+                    <time class="entry-date updated published dt-updated dt-published" datetime="2026-12-23T23:27:00.062-08:00">Dec 23, 2026, 11:27 PM</time>
                     <a href="/garden/spreadsheets/excel_formulas/" class="url u-url"></a>
                 </small></hgroup>
                 <div class="e-content">
@@ -130,7 +130,7 @@
 </code></pre>
 <p>The first two formulas split at the first space. The last extracts text after the final slash. These examples require the delimiter to be present.</p>
 <h2 id="file-names" tabindex="-1">File names <a class="external-link" href="#file-names" aria-hidden="true">#</a></h2>
-<p>For a Windows path in A2, the source uses the following formulas to isolate the name and then its extension. Put the first result in B2.</p>
+<p>For a Windows path in A2, use these formulas to isolate the name and then its extension. Put the first result in B2.</p>
 <pre><code class="language-excel">=MID(A2,FIND(&quot;*&quot;,SUBSTITUTE(A2,&quot;\&quot;,&quot;*&quot;,LEN(A2)-LEN(SUBSTITUTE(A2,&quot;\&quot;,&quot;&quot;))))+1,LEN(A2))
 =MID(B2,FIND(&quot;*&quot;,SUBSTITUTE(B2,&quot;.&quot;,&quot;*&quot;,LEN(B2)-LEN(SUBSTITUTE(B2,&quot;.&quot;,&quot;&quot;))))+1,LEN(B2))
 </code></pre>
@@ -139,7 +139,7 @@
 <p>To return Y when A2 appears in the specified range, use</p>
 <pre><code class="language-excel">=IF(ISERROR(MATCH(A2,$C$2:$C$201,0)),&quot;N&quot;,&quot;Y&quot;)
 </code></pre>
-<p>The INDEX and MATCH example above returns a value from column W when the lookup value in V2 matches a value in column X. Both ranges must start on the same row.</p>
+<p>The INDEX and MATCH formula above returns a value from column W when the lookup value in V2 matches a value in column X. Both ranges must start on the same row.</p>
 <p><a href="../">Spreadsheets</a></p>
 
                 </div>
