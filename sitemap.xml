@@ -3,19 +3,193 @@
     
         <url>
             <loc>https://techlifeweb.com/garden/film/watch_list/</loc>
-            <lastmod>2026-12-24T06:45:11.844Z</lastmod>
+            <lastmod>2026-12-24T07:10:35.440Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/productivity/weekly_planning/</loc>
+            <lastmod>2026-12-24T07:10:35.433Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/planning/</loc>
+            <lastmod>2026-12-24T07:10:35.425Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/</loc>
+            <lastmod>2026-12-24T07:10:35.406Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/catholic_faith/mary_in_early_writings/</loc>
+            <lastmod>2026-12-24T07:07:29.998Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/catholic_faith/bible/</loc>
+            <lastmod>2026-12-24T07:07:29.990Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/social/mastodon/</loc>
+            <lastmod>2026-12-24T07:07:29.977Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/california_destinations/</loc>
+            <lastmod>2026-12-24T07:07:29.974Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/rail_travel/</loc>
+            <lastmod>2026-12-24T07:07:29.957Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/spreadsheets/excel_formulas/</loc>
+            <lastmod>2026-12-24T07:07:29.953Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/photography/insta360_manual/</loc>
+            <lastmod>2026-12-24T07:07:29.949Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/web/website_directories/</loc>
+            <lastmod>2026-12-24T07:07:29.934Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/productivity/todoist_recurrence/</loc>
+            <lastmod>2026-12-24T07:07:29.932Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/california/</loc>
+            <lastmod>2026-12-24T07:06:00.157Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/productivity/organizing_routines/</loc>
+            <lastmod>2026-12-24T07:06:00.108Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/photography/photo_organization/</loc>
+            <lastmod>2026-12-24T07:05:59.991Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/washington_dc/</loc>
+            <lastmod>2026-12-24T07:04:30.058Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/san_diego/</loc>
+            <lastmod>2026-12-24T07:04:30.055Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/london/</loc>
+            <lastmod>2026-12-24T07:04:30.040Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/norway/</loc>
+            <lastmod>2026-12-24T07:04:30.032Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/france/</loc>
+            <lastmod>2026-12-24T07:04:30.016Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/united_kingdom/</loc>
+            <lastmod>2026-12-24T07:04:29.997Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/boston/</loc>
+            <lastmod>2026-12-24T07:04:29.990Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/red_bluff/</loc>
+            <lastmod>2026-12-24T07:04:29.983Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/england/</loc>
+            <lastmod>2026-12-24T07:04:29.979Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/alaska/</loc>
+            <lastmod>2026-12-24T07:02:59.924Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/missouri/</loc>
+            <lastmod>2026-12-24T07:02:59.912Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/ojai/</loc>
+            <lastmod>2026-12-24T07:02:59.904Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/kansas_city/</loc>
+            <lastmod>2026-12-24T07:02:59.900Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/canada/</loc>
+            <lastmod>2026-12-24T07:02:59.873Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/travel/chico/</loc>
+            <lastmod>2026-12-24T07:01:29.830Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
         <url>
             <loc>https://techlifeweb.com/garden/catholic_faith/reading_list/</loc>
             <lastmod>2026-12-24T06:45:11.838Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/canada/</loc>
-            <lastmod>2026-12-24T06:45:11.803Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -38,12 +212,6 @@
         </url>
     
         <url>
-            <loc>https://techlifeweb.com/garden/travel/red_bluff/</loc>
-            <lastmod>2026-12-24T06:45:11.732Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
             <loc>https://techlifeweb.com/oldgarden/travelfiles/unitedkingdom/</loc>
             <lastmod>2026-12-24T06:45:11.724Z</lastmod>
             <changefreq>daily</changefreq>
@@ -58,12 +226,6 @@
         <url>
             <loc>https://techlifeweb.com/oldgarden/photography/notesontheperfectphotographyworkflow/</loc>
             <lastmod>2026-12-24T06:45:11.710Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/kansas_city/</loc>
-            <lastmod>2026-12-24T06:45:11.695Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -88,12 +250,6 @@
         <url>
             <loc>https://techlifeweb.com/oldgarden/productivity/</loc>
             <lastmod>2026-12-24T06:45:11.674Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/washington_dc/</loc>
-            <lastmod>2026-12-24T06:45:11.632Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -124,12 +280,6 @@
         <url>
             <loc>https://techlifeweb.com/oldgarden/productivity/gtdvsvirtualplanningmodel/</loc>
             <lastmod>2026-12-24T06:45:11.569Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/catholic_faith/mary_in_early_writings/</loc>
-            <lastmod>2026-12-24T06:45:11.536Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -176,12 +326,6 @@
         </url>
     
         <url>
-            <loc>https://techlifeweb.com/garden/travel/boston/</loc>
-            <lastmod>2026-12-24T06:45:11.424Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
             <loc>https://techlifeweb.com/oldgarden/Reading%20Journey/</loc>
             <lastmod>2026-12-24T06:45:11.400Z</lastmod>
             <changefreq>daily</changefreq>
@@ -196,12 +340,6 @@
         <url>
             <loc>https://techlifeweb.com/oldgarden/howtos/</loc>
             <lastmod>2026-12-24T06:45:11.374Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/california_destinations/</loc>
-            <lastmod>2026-12-24T06:45:11.351Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -256,18 +394,6 @@
         <url>
             <loc>https://techlifeweb.com/oldgarden/travelfiles/norway/</loc>
             <lastmod>2026-12-24T06:45:11.259Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/alaska/</loc>
-            <lastmod>2026-12-24T06:45:11.258Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/san_diego/</loc>
-            <lastmod>2026-12-24T06:45:11.235Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -338,12 +464,6 @@
         </url>
     
         <url>
-            <loc>https://techlifeweb.com/garden/travel/france/</loc>
-            <lastmod>2026-12-24T06:45:11.084Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
             <loc>https://techlifeweb.com/garden/catholic_faith/prayer_names/</loc>
             <lastmod>2026-12-24T06:45:11.038Z</lastmod>
             <changefreq>daily</changefreq>
@@ -410,26 +530,8 @@
         </url>
     
         <url>
-            <loc>https://techlifeweb.com/garden/productivity/organizing_routines/</loc>
-            <lastmod>2026-12-24T06:45:10.918Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/united_kingdom/</loc>
-            <lastmod>2026-12-24T06:45:10.905Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
             <loc>https://techlifeweb.com/garden/windows/repair_resources/</loc>
             <lastmod>2026-12-24T06:45:10.904Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/missouri/</loc>
-            <lastmod>2026-12-24T06:45:10.895Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -454,12 +556,6 @@
         <url>
             <loc>https://techlifeweb.com/oldgarden/productivity/latchnoteorganization/</loc>
             <lastmod>2026-12-24T06:45:10.849Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/spreadsheets/excel_formulas/</loc>
-            <lastmod>2026-12-24T06:45:10.819Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -512,12 +608,6 @@
         </url>
     
         <url>
-            <loc>https://techlifeweb.com/garden/catholic_faith/bible/</loc>
-            <lastmod>2026-12-24T06:45:10.544Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
             <loc>https://techlifeweb.com/oldgarden/travelfiles/ojainotes/</loc>
             <lastmod>2026-12-24T06:45:10.504Z</lastmod>
             <changefreq>daily</changefreq>
@@ -554,18 +644,6 @@
         </url>
     
         <url>
-            <loc>https://techlifeweb.com/garden/photography/photo_organization/</loc>
-            <lastmod>2026-12-24T06:45:10.421Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/photography/insta360_manual/</loc>
-            <lastmod>2026-12-24T06:45:10.394Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
             <loc>https://techlifeweb.com/garden/photography/video_resources/</loc>
             <lastmod>2026-12-24T06:45:10.383Z</lastmod>
             <changefreq>daily</changefreq>
@@ -574,12 +652,6 @@
         <url>
             <loc>https://techlifeweb.com/oldgarden/travelfiles/france/</loc>
             <lastmod>2026-12-24T06:45:10.365Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/london/</loc>
-            <lastmod>2026-12-24T06:45:10.359Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -638,12 +710,6 @@
         </url>
     
         <url>
-            <loc>https://techlifeweb.com/garden/travel/ojai/</loc>
-            <lastmod>2026-12-24T06:45:10.194Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
             <loc>https://techlifeweb.com/oldgarden/piholenotesandlinks/</loc>
             <lastmod>2026-12-24T06:45:10.163Z</lastmod>
             <changefreq>daily</changefreq>
@@ -680,32 +746,8 @@
         </url>
     
         <url>
-            <loc>https://techlifeweb.com/garden/productivity/todoist_recurrence/</loc>
-            <lastmod>2026-12-24T06:45:10.067Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/productivity/weekly_planning/</loc>
-            <lastmod>2026-12-24T06:45:10.049Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/california/</loc>
-            <lastmod>2026-12-24T06:45:10.039Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
             <loc>https://techlifeweb.com/oldgarden/productivity/todoistrecurringtasks/</loc>
             <lastmod>2026-12-24T06:45:10.020Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/england/</loc>
-            <lastmod>2026-12-24T06:45:09.994Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -742,18 +784,6 @@
         <url>
             <loc>https://techlifeweb.com/garden/reading/</loc>
             <lastmod>2026-12-24T06:45:09.866Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/norway/</loc>
-            <lastmod>2026-12-24T06:45:09.841Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/planning/</loc>
-            <lastmod>2026-12-24T06:45:09.783Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -818,12 +848,6 @@
         </url>
     
         <url>
-            <loc>https://techlifeweb.com/garden/web/website_directories/</loc>
-            <lastmod>2026-12-24T06:45:09.543Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
             <loc>https://techlifeweb.com/oldgarden/mastodon/</loc>
             <lastmod>2026-12-24T06:45:09.507Z</lastmod>
             <changefreq>daily</changefreq>
@@ -832,12 +856,6 @@
         <url>
             <loc>https://techlifeweb.com/oldgarden/travelfiles/california/</loc>
             <lastmod>2026-12-24T06:45:09.506Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/social/mastodon/</loc>
-            <lastmod>2026-12-24T06:45:09.491Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -862,12 +880,6 @@
         <url>
             <loc>https://techlifeweb.com/garden/reading/word_notes/</loc>
             <lastmod>2026-12-24T06:45:09.432Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/chico/</loc>
-            <lastmod>2026-12-24T06:45:09.419Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
@@ -904,12 +916,6 @@
         <url>
             <loc>https://techlifeweb.com/oldgarden/batchfile/batchshutdownandresetonedrive/</loc>
             <lastmod>2026-12-24T06:45:09.300Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/travel/rail_travel/</loc>
-            <lastmod>2026-12-24T06:45:09.282Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     

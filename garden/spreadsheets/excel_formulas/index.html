@@ -105,7 +105,7 @@
                 <hgroup><h1 class="p-name entry-title">&#127793;Excel formulas</h1>
                 <br><small>Published <address class="p-author author h-card vcard"><a rel="author" href="/hcard/" class="u-url url p-name fn"></a><span style="display: none"><picture><source type="image/webp" srcset="/img/MYHC-uSYOi-200.webp 200w"><img class="u-photo photo" src="/img/MYHC-uSYOi-200.jpeg" decoding="async" alt="Scott Kingery" width="200" height="200"></picture></span></address>
 &nbsp;on&nbsp;
-                    <time class="entry-date updated published dt-updated dt-published" datetime="2026-12-23T22:45:10.819-08:00">Dec 23, 2026, 10:45 PM</time>
+                    <time class="entry-date updated published dt-updated dt-published" datetime="2026-12-23T23:07:29.953-08:00">Dec 23, 2026, 11:07 PM</time>
                     <a href="/garden/spreadsheets/excel_formulas/" class="url u-url"></a>
                 </small></hgroup>
                 <div class="e-content">
@@ -135,6 +135,11 @@
 =MID(B2,FIND(&quot;*&quot;,SUBSTITUTE(B2,&quot;.&quot;,&quot;*&quot;,LEN(B2)-LEN(SUBSTITUTE(B2,&quot;.&quot;,&quot;&quot;))))+1,LEN(B2))
 </code></pre>
 <p><a href="https://www.youtube.com/watch?v=325GKIXPsSI">Merge sheets by a key column</a> provides a video example.</p>
+<h2 id="test-for-a-match" tabindex="-1">Test for a match <a class="external-link" href="#test-for-a-match" aria-hidden="true">#</a></h2>
+<p>To return Y when A2 appears in the specified range, use</p>
+<pre><code class="language-excel">=IF(ISERROR(MATCH(A2,$C$2:$C$201,0)),&quot;N&quot;,&quot;Y&quot;)
+</code></pre>
+<p>The INDEX and MATCH example above returns a value from column W when the lookup value in V2 matches a value in column X. Both ranges must start on the same row.</p>
 <p><a href="../">Spreadsheets</a></p>
 
                 </div>
