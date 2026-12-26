@@ -105,14 +105,67 @@
                 <hgroup><h1 class="p-name entry-title">&#127793;Windows repair resources</h1>
                 <br><small>Published <address class="p-author author h-card vcard"><a rel="author" href="/hcard/" class="u-url url p-name fn"></a><span style="display: none"><picture><source type="image/webp" srcset="/img/MYHC-uSYOi-200.webp 200w"><img class="u-photo photo" src="/img/MYHC-uSYOi-200.jpeg" decoding="async" alt="Scott Kingery" width="200" height="200"></picture></span></address>
 &nbsp;on&nbsp;
-                    <time class="entry-date updated published dt-updated dt-published" datetime="2026-12-23T23:26:59.951-08:00">Dec 23, 2026, 11:26 PM</time>
+                    <time class="entry-date updated published dt-updated dt-published" datetime="2026-12-26T12:13:56.428-08:00">Dec 26, 2026, 12:13 PM</time>
                     <a href="/garden/windows/repair_resources/" class="url u-url"></a>
                 </small></hgroup>
                 <div class="e-content">
                 <!-- social POSSE -->
                 <!-- End social POSSE -->
-                    <p><a href="https://www.windowscentral.com/how-use-sfc-scannow-command-fix-problems-windows-10">Windows Central's SFC guide</a> discusses system file checks. DISM can also be used for image repair.</p>
-<p>Offline repair requires the correct Windows and boot volume paths. Drive letters can differ in recovery mode. Confirm the paths before using an offline command.</p>
+                    <h2 id="scan-hard-drive" tabindex="-1">Scan Hard Drive <a class="external-link" href="#scan-hard-drive" aria-hidden="true">#</a></h2>
+<p>How to use Windows 10's System File Checker (SFC) scannow command to fix problems | Windows Central</p>
+<p>How to use Windows 10's System File Checker (SFC) scannow command to fix problems | Windows Central <a href="https://www.windowscentral.com/how-use-sfc-scannow-command-fix-problems-windows-10">https://www.windowscentral.com/how-use-sfc-scannow-command-fix-problems-windows-10</a></p>
+<p>How to repair Windows 10 with System File Checker offline</p>
+<p>To repair Windows 10 using SFC with the offline option, use these steps:</p>
+<ol>
+<li>Open Settings.</li>
+<li>Click on Update &amp; Security.</li>
+<li>Click on Recovery.</li>
+<li>Under the &quot;Advanced startup&quot; section, click the Restart now button.</li>
+<li>Click on Troubleshoot.</li>
+<li>Click on Advanced options.</li>
+<li>Click on Command Prompt. (After selecting the option, the device will reboot.)</li>
+<li>Select your account in the Advanced startup options.</li>
+<li>Confirm the account password.</li>
+<li>Click the Continue button.</li>
+<li>Type the following command to start the diskpart tool and press Enter:</li>
+</ol>
+<pre><code>
+diskpart
+
+</code></pre>
+<ol>
+<li>Type the following command to determine the location of the Windows and System Reserved partitions and press Enter:</li>
+</ol>
+<pre><code>
+list volume
+
+</code></pre>
+<ol>
+<li>Confirm the current drive letter assignment for the System Reserved partition (the one close to 500MB) and Windows 10 partition, usually the volume with the largest size.</li>
+<li>Type the following command to exit diskpart and press Enter:</li>
+</ol>
+<pre><code>
+exit
+
+</code></pre>
+<ol>
+<li>Type the following command to run the System File Checker offline and press Enter:</li>
+</ol>
+<pre><code>
+sfc /scannow /offbootdir=F:\ /offwindir=C:\Windows
+
+</code></pre>
+<p>In the command, we are using the /offboodir option to specify the drive letter of the System Reserved partition, which in this case is F. Also, the /offwindir option specifies the location of the Windows 10 files, which in this case is C:\Windows.</p>
+<ol>
+<li>Click the X button to close Command Prompt.</li>
+<li>Click on Continue.</li>
+</ol>
+<p>Once you complete the steps, the command tool will fix any problems with system files on Windows 10, and the device will restart normally.</p>
+<p>If this doesn't repair all then run:</p>
+<pre><code>
+dism /online /cleanup-image /restorehealth
+
+</code></pre>
 <p><a href="../">Windows</a></p>
 
                 </div>

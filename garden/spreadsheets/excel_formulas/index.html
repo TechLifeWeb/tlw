@@ -105,41 +105,83 @@
                 <hgroup><h1 class="p-name entry-title">&#127793;Excel formulas</h1>
                 <br><small>Published <address class="p-author author h-card vcard"><a rel="author" href="/hcard/" class="u-url url p-name fn"></a><span style="display: none"><picture><source type="image/webp" srcset="/img/MYHC-uSYOi-200.webp 200w"><img class="u-photo photo" src="/img/MYHC-uSYOi-200.jpeg" decoding="async" alt="Scott Kingery" width="200" height="200"></picture></span></address>
 &nbsp;on&nbsp;
-                    <time class="entry-date updated published dt-updated dt-published" datetime="2026-12-23T23:27:00.062-08:00">Dec 23, 2026, 11:27 PM</time>
+                    <time class="entry-date updated published dt-updated dt-published" datetime="2026-12-26T13:29:05.571-08:00">Dec 26, 2026, 1:29 PM</time>
                     <a href="/garden/spreadsheets/excel_formulas/" class="url u-url"></a>
                 </small></hgroup>
                 <div class="e-content">
                 <!-- social POSSE -->
                 <!-- End social POSSE -->
-                    <h2 id="display-and-fill" tabindex="-1">Display and fill <a class="external-link" href="#display-and-fill" aria-hidden="true">#</a></h2>
-<p>If a formula appears as text, change the cell format to General and re-enter the formula. To fill a selected range from its top cell, select the range and press Ctrl+D.</p>
-<h2 id="count-and-match" tabindex="-1">Count and match <a class="external-link" href="#count-and-match" aria-hidden="true">#</a></h2>
-<pre><code class="language-excel">=COUNTIF(Sheet1!C:C,Sheet2!A1)
-=IF(COUNTIF(C:C,A38)&gt;0,&quot;Exists&quot;,&quot;Not Found&quot;)
-=IFERROR(INDEX(W$2:W$25000,MATCH(V2,X$2:X$25000,0)),&quot;&quot;)
+                    <h2 id="general-tips" tabindex="-1">General Tips <a class="external-link" href="#general-tips" aria-hidden="true">#</a></h2>
+<ul>
+<li>If showing formulas instead of results, check if the field is formatted as Text and change it to General</li>
+<li>Copying all the way down
+<ul>
+<li>Another way to accomplish this is to use a combination of the fill-down shortcut and the select all in range. After you enter the data in the cell, press <code>Ctrl+Shift+End</code> to select from the current cell to the end of the range that would be auto-filled. Then, press <code>Ctrl+D</code> to &quot;fill down&quot; into the entire range from the top cell.</li>
+</ul>
+</li>
+</ul>
+<h2 id="count" tabindex="-1">Count <a class="external-link" href="#count" aria-hidden="true">#</a></h2>
+<p>This formula will count the number of times the value in cell <code>A1</code> on <code>Sheet2</code> appears in column <code>C</code> of <code>Sheet1</code>.</p>
+<pre><code>=COUNTIF(Sheet1!C:C, Sheet2!A1)
 </code></pre>
-<p>For a range with no blanks, this older formula counts distinct values. Check for blanks and errors before using it.</p>
-<pre><code class="language-excel">=SUMPRODUCT(1/COUNTIF(C2:C1990,C2:C1990))
+<h2 id="count-distinct" tabindex="-1">Count Distinct <a class="external-link" href="#count-distinct" aria-hidden="true">#</a></h2>
+<p>This will count the distinct values C2 to C1990</p>
+<pre><code>=SUMPRODUCT(1/COUNTIF(C2:C1990,C2:C1990))
 </code></pre>
-<h2 id="text" tabindex="-1">Text <a class="external-link" href="#text" aria-hidden="true">#</a></h2>
-<pre><code class="language-excel">=LEFT(A1,FIND(&quot; &quot;,A1)-1)
-=RIGHT(A1,LEN(A1)-FIND(&quot; &quot;,A1))
-=SUBSTITUTE(A1,&quot;, &quot;,&quot;,&quot;)
-=IF(ISNUMBER(SEARCH(&quot;trend&quot;,B2)),&quot;Yes&quot;,&quot;No&quot;)
-=RIGHT(R2,LEN(R2)-FIND(&quot;@&quot;,SUBSTITUTE(R2,&quot;/&quot;,&quot;@&quot;,LEN(R2)-LEN(SUBSTITUTE(R2,&quot;/&quot;,&quot;&quot;)))))
+<h2 id="get-left-of-or-right-of" tabindex="-1">Get left of or right of <a class="external-link" href="#get-left-of-or-right-of" aria-hidden="true">#</a></h2>
+<p>Get everything to the left of the first space</p>
+<pre><code>=LEFT(A1, FIND(&quot; &quot;, A1) - 1)
 </code></pre>
-<p>The first two formulas split at the first space. The last extracts text after the final slash. These examples require the delimiter to be present.</p>
-<h2 id="file-names" tabindex="-1">File names <a class="external-link" href="#file-names" aria-hidden="true">#</a></h2>
-<p>For a Windows path in A2, use these formulas to isolate the name and then its extension. Put the first result in B2.</p>
-<pre><code class="language-excel">=MID(A2,FIND(&quot;*&quot;,SUBSTITUTE(A2,&quot;\&quot;,&quot;*&quot;,LEN(A2)-LEN(SUBSTITUTE(A2,&quot;\&quot;,&quot;&quot;))))+1,LEN(A2))
-=MID(B2,FIND(&quot;*&quot;,SUBSTITUTE(B2,&quot;.&quot;,&quot;*&quot;,LEN(B2)-LEN(SUBSTITUTE(B2,&quot;.&quot;,&quot;&quot;))))+1,LEN(B2))
+<p>To extract everything to the right of the first space in cell A1, you can use this formula:</p>
+<pre><code>=RIGHT(A1, LEN(A1) - FIND(&quot; &quot;, A1))
 </code></pre>
-<p><a href="https://www.youtube.com/watch?v=325GKIXPsSI">Merge sheets by a key column</a> provides a video example.</p>
-<h2 id="test-for-a-match" tabindex="-1">Test for a match <a class="external-link" href="#test-for-a-match" aria-hidden="true">#</a></h2>
-<p>To return Y when A2 appears in the specified range, use</p>
-<pre><code class="language-excel">=IF(ISERROR(MATCH(A2,$C$2:$C$201,0)),&quot;N&quot;,&quot;Y&quot;)
+<p>This formula works by finding the position of the first space in A1 using the <code>FIND</code> function, then using the <code>RIGHT</code> function to extract the text from that position to the end of the string.</p>
+<h2 id="getting-the-file-name-and-extension-from-a-path" tabindex="-1">Getting the file name and extension from a path <a class="external-link" href="#getting-the-file-name-and-extension-from-a-path" aria-hidden="true">#</a></h2>
+<pre><code>Given a path in A2 like: &quot;C:\My\SuperLongPath\to the file\facts and figures.xlsx&quot;
+
+In B2, get just the file name with: =MID(A2,FIND(&quot;*&quot;,SUBSTITUTE(A2,&quot;\&quot;,&quot;*&quot;,LEN(A2)-LEN(SUBSTITUTE(A2,&quot;\&quot;,&quot;&quot;))))+1,LEN(A2))
+
+In C2, get the extension from B2 with: =MID(B2,FIND(&quot;*&quot;,SUBSTITUTE(B2,&quot;.&quot;,&quot;*&quot;,LEN(B2)-LEN(SUBSTITUTE(B2,&quot;.&quot;,&quot;&quot;))))+1,LEN(B2))
 </code></pre>
-<p>The INDEX and MATCH formula above returns a value from column W when the lookup value in V2 matches a value in column X. Both ranges must start on the same row.</p>
+<h2 id="remove-spaces-after-commas" tabindex="-1">Remove spaces after commas <a class="external-link" href="#remove-spaces-after-commas" aria-hidden="true">#</a></h2>
+<pre><code>=SUBSTITUTE(A1, &quot;, &quot;, &quot;,&quot;)
+</code></pre>
+<h2 id="see-if-value-in-one-column-is-in-the-other" tabindex="-1">See if value in one column is in the other <a class="external-link" href="#see-if-value-in-one-column-is-in-the-other" aria-hidden="true">#</a></h2>
+<ul>
+<li>This looks through column C to find the value in A38</li>
+</ul>
+<pre><code>=IF(COUNTIF(C:C,A38)&gt; 0,&quot;Exists&quot;,&quot;Not Found&quot;)
+</code></pre>
+<ul>
+<li>This looks up the value of A2 in the C column (starting at C2)</li>
+<li>If there is a match it returns Y, else N</li>
+</ul>
+<pre><code>=IF(ISERROR(MATCH(A2,$C$2:$C$201,0)),&quot;N&quot;,&quot;Y&quot;)
+</code></pre>
+<h2 id="find-a-string-in-a-sting" tabindex="-1">Find a string in a sting <a class="external-link" href="#find-a-string-in-a-sting" aria-hidden="true">#</a></h2>
+<ul>
+<li>to find the word &quot;trend&quot; in B2</li>
+</ul>
+<pre><code>=IF(ISNUMBER(SEARCH(&quot;trend&quot;,B2)), &quot;Yes&quot;, &quot;No&quot;)
+</code></pre>
+<h2 id="find-last-instance-of-a-string" tabindex="-1">Find last instance of a string <a class="external-link" href="#find-last-instance-of-a-string" aria-hidden="true">#</a></h2>
+<ul>
+<li>This finds the last / and returns everything to the right</li>
+</ul>
+<pre><code>=RIGHT(R2,LEN(R2)-FIND(&quot;@&quot;,SUBSTITUTE(R2,&quot;/&quot;,&quot;@&quot;,LEN(R2)-LEN(SUBSTITUTE(R2,&quot;/&quot;,&quot;&quot;)))))
+</code></pre>
+<h2 id="look-up-a-value-in-a-column-and-return-adjacent-value" tabindex="-1">Look up a value in a column and return adjacent value <a class="external-link" href="#look-up-a-value-in-a-column-and-return-adjacent-value" aria-hidden="true">#</a></h2>
+<ul>
+<li>This looks up V2 in the X range and returns a value from the W range</li>
+</ul>
+<pre><code>=IFERROR(INDEX(W$2:W$25000,MATCH(V2,X$2:X$25000,0)),&quot;&quot;)
+
+=IFERROR(INDEX(return_value_range,MATCH(value_to_lookup,range_of_lookup_values,0)),&quot;&quot;)
+</code></pre>
+<h2 id="youtube-videos" tabindex="-1">YouTube Videos <a class="external-link" href="#youtube-videos" aria-hidden="true">#</a></h2>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=325GKIXPsSI">Excel - Merge Data from Multiple Sheets Based on Key Column - YouTube</a> — A video on combining Excel sheets using a shared key column.</li>
+</ul>
 <p><a href="../">Spreadsheets</a></p>
 
                 </div>

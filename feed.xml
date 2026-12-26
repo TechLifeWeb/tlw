@@ -7,11 +7,26 @@
     <atom:link href="https://techlifeweb.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Exploring the digital life</description>
     <language>en-us</language>
-      <pubDate>Wed, 23 Dec 2026 07:23:24 PST</pubDate>
-      <lastBuildDate>Wed, 23 Dec 2026 07:23:24 PST</lastBuildDate>
+      <pubDate>Sat, 26 Dec 2026 13:40:17 PST</pubDate>
+      <lastBuildDate>Sat, 26 Dec 2026 13:40:17 PST</lastBuildDate>
       <docs>https://www.rssboard.org/rss-specification</docs>
       <generator>11ty</generator>
     
+    <item>
+      <title>Note 2026-12-26T13:40:17.000-08:00</title><link>https://techlifeweb.com/blog/2026/12/post-2026-12-26t134016/</link>
+      <description>
+        <div class="bridgy"><a aria-hidden="true" href="https://brid.gy/publish/mastodon"></a><data class="p-bridgy-omit-link" value="" />
+        </div>   
+        <div class="e-content e-bridgy-mastodon-content" >              
+            &lt;p&gt;Moby posted 24 hours of his ambient music online. You can access the playlist directly at &lt;a href=&quot;https://moby.la/ambient-247&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;https://moby.la/ambient-247&lt;/a&gt; — it&#39;s available on YouTube, Spotify, and SoundCloud, with the YouTube version kept completely ad-free for uninterrupted listening. &lt;a href=&quot;https://www.youtube.com/live/Sz3WbOSOO8w&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;https://www.youtube.com/live/Sz3WbOSOO8w&lt;/a&gt;&lt;br&gt;
+#music #ambient #moby&lt;/p&gt;
+
+        </div>
+</description>
+      <pubDate>Sat, 26 Dec 2026 13:40:17 PST</pubDate>
+      <dc:creator>Scott Kingery</dc:creator>
+      <guid>https://techlifeweb.com/blog/2026/12/post-2026-12-26t134016/</guid>
+    </item>
     <item>
       <title>Note 2026-12-26T10:35:22.000-08:00</title><link>https://techlifeweb.com/techlifeweb@indieweb.social/117854052195391661/</link>
       <description>   

@@ -14,10 +14,35 @@
     <description>Exploring the digital life</description>
     <language>en-us</language>
 
-    <pubDate>Wed, 23 Dec 2026 07:23:24 PST</pubDate>
-    <lastBuildDate>Wed, 23 Dec 2026 07:23:24 PST</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 13:40:17 PST</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:40:17 PST</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>11ty</generator>
+
+    <item>
+      <title>Note 2026-12-26T13:40:17.000-08:00</title>
+
+      <link>https://techlifeweb.com/blog/2026/12/post-2026-12-26t134016/</link>
+
+      <!-- Summary / fallback -->
+      <description ><![CDATA[
+        <p>Moby posted 24 hours of his ambient music online. You can access the playlist directly at <a href="https://moby.la/ambient-247" target="_blank" rel="noopener noreferrer">https://moby.la/ambient-247</a> — it's available on YouTube, Spotify, and SoundCloud, with the YouTube version kept completely ad-free for uninterrupted listening. <a href="https://www.youtube.com/live/Sz3WbOSOO8w" target="_blank" rel="noopener noreferrer">https://www.youtube.com/live/Sz3WbOSOO8w</a><br />
+#music #ambient #moby</p>
+
+      ]]></description>
+
+      <!-- Full HTML content -->
+      <content:encoded><![CDATA[
+        <p>Moby posted 24 hours of his ambient music online. You can access the playlist directly at <a href="https://moby.la/ambient-247" target="_blank" rel="noopener noreferrer">https://moby.la/ambient-247</a> — it's available on YouTube, Spotify, and SoundCloud, with the YouTube version kept completely ad-free for uninterrupted listening. <a href="https://www.youtube.com/live/Sz3WbOSOO8w" target="_blank" rel="noopener noreferrer">https://www.youtube.com/live/Sz3WbOSOO8w</a><br />
+#music #ambient #moby</p>
+
+      ]]></content:encoded>
+
+      <pubDate>Sat, 26 Dec 2026 13:40:17 PST</pubDate>
+      <dc:creator>Scott Kingery</dc:creator>
+      <guid isPermaLink="true">https://techlifeweb.com/blog/2026/12/post-2026-12-26t134016/</guid>
+
+    </item>
 
     <item>
       <title>Note 2026-12-23T07:23:24.000-08:00</title>

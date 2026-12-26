@@ -105,16 +105,19 @@
                 <hgroup><h1 class="p-name entry-title">&#127793;Dataview fields</h1>
                 <br><small>Published <address class="p-author author h-card vcard"><a rel="author" href="/hcard/" class="u-url url p-name fn"></a><span style="display: none"><picture><source type="image/webp" srcset="/img/MYHC-uSYOi-200.webp 200w"><img class="u-photo photo" src="/img/MYHC-uSYOi-200.jpeg" decoding="async" alt="Scott Kingery" width="200" height="200"></picture></span></address>
 &nbsp;on&nbsp;
-                    <time class="entry-date updated published dt-updated dt-published" datetime="2026-12-23T22:45:10.301-08:00">Dec 23, 2026, 10:45 PM</time>
+                    <time class="entry-date updated published dt-updated dt-published" datetime="2026-12-26T12:13:55.978-08:00">Dec 26, 2026, 12:13 PM</time>
                     <a href="/garden/notes/dataview_fields/" class="url u-url"></a>
                 </small></hgroup>
                 <div class="e-content">
                 <!-- social POSSE -->
                 <!-- End social POSSE -->
-                    <p>With Dataview installed, use an inline JavaScript expression to inspect the current note.</p>
-<pre><code class="language-text">$= dv.span(dv.current())
+                    <p>If you have the Dataview Plugin installed in your Obsidian Vault, you can use this snippet of code to list all the fields and their value that dataview can see. This helps in programming Dataview queries because it helps you understand the structure of the page.</p>
+<p>Put the following in a dataviewjs block</p>
+<pre><code>$= dv.span(dv.current())
 </code></pre>
-<p>The result can help identify fields to use in a query. See the <a href="https://s-blu.github.io/basic-dataview-query-builder/">Dataview query builder</a> for another starting point.</p>
+<p>Here is an example of the result of that code:</p>
+<p>tags: <a href="../obsidian_resources/">Obsidian</a></p>
+<p><picture><source type="image/webp" srcset="/img/yqBmxePPkZ-602.webp 602w"><img class="u-photo" src="/img/yqBmxePPkZ-602.jpeg" alt="Example Dataview field listing" width="602" height="935"></picture></p>
 <p><a href="../">Notes and Obsidian</a></p>
 
                 </div>

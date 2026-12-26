@@ -105,19 +105,23 @@
                 <hgroup><h1 class="p-name entry-title">&#127793;Windows package management</h1>
                 <br><small>Published <address class="p-author author h-card vcard"><a rel="author" href="/hcard/" class="u-url url p-name fn"></a><span style="display: none"><picture><source type="image/webp" srcset="/img/MYHC-uSYOi-200.webp 200w"><img class="u-photo photo" src="/img/MYHC-uSYOi-200.jpeg" decoding="async" alt="Scott Kingery" width="200" height="200"></picture></span></address>
 &nbsp;on&nbsp;
-                    <time class="entry-date updated published dt-updated dt-published" datetime="2026-12-23T22:45:10.797-08:00">Dec 23, 2026, 10:45 PM</time>
+                    <time class="entry-date updated published dt-updated dt-published" datetime="2026-12-26T12:13:56.767-08:00">Dec 26, 2026, 12:13 PM</time>
                     <a href="/garden/windows/package_management/" class="url u-url"></a>
                 </small></hgroup>
                 <div class="e-content">
                 <!-- social POSSE -->
                 <!-- End social POSSE -->
-                    <p>Run these commands in Windows Terminal. Review the package list before upgrading.</p>
-<pre><code class="language-powershell">winget upgrade --include-unknown
-winget list --source winget
+                    <p>Open an Elevated command prompt<br>
+List everything it things it can upgrade</p>
+<pre><code class="language-bash">winget upgrade --include-unknown
 </code></pre>
-<p>To upgrade the available packages, including those with unknown installed versions, run the following after reviewing the list.</p>
-<pre><code class="language-powershell">winget upgrade --all --include-unknown
+<p>Upgrade them all</p>
+<pre><code class="language-bash">winget upgrade --all --include-unknown
 </code></pre>
+<p>List everything installed by winget</p>
+<pre><code class="language-bash">winget list --source &quot;winget&quot;
+</code></pre>
+<p><a href="../utilities/">windowstips</a></p>
 <p><a href="../">Windows</a></p>
 
                 </div>
