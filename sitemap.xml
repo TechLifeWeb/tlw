@@ -2,6 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     
         <url>
+            <loc>https://techlifeweb.com/techlifeweb@indieweb.social/117885527708978757/</loc>
+            <lastmod>2027-01-01T08:00:00.846Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
+            <loc>https://techlifeweb.com/garden/windows/batch_reset_onedrive/</loc>
+            <lastmod>2026-12-31T07:16:07.132Z</lastmod>
+            <changefreq>daily</changefreq>
+        </url>
+    
+        <url>
             <loc>https://techlifeweb.com/garden/notes/templater_daily_navigation/</loc>
             <lastmod>2026-12-31T07:11:38.339Z</lastmod>
             <changefreq>daily</changefreq>
@@ -52,12 +64,6 @@
         <url>
             <loc>https://techlifeweb.com/garden/notes/</loc>
             <lastmod>2026-12-31T07:02:33.189Z</lastmod>
-            <changefreq>daily</changefreq>
-        </url>
-    
-        <url>
-            <loc>https://techlifeweb.com/garden/windows/batch_reset_onedrive/</loc>
-            <lastmod>2026-12-31T07:02:33.173Z</lastmod>
             <changefreq>daily</changefreq>
         </url>
     
